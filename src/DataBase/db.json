@@ -1,0 +1,403 @@
+{
+  "users": [
+    {
+      "id": "1da2",
+      "name": "Ramarao",
+      "email": "rama@gmail.com",
+      "password": "1234"
+    },
+    {
+      "id": "63f7",
+      "name": "Ramarao",
+      "email": "rama@gmail.com",
+      "password": "1234"
+    },
+    {
+      "id": "26ae",
+      "name": "Sameer Sayyad",
+      "email": "sameer@gmail.com",
+      "password": "sameer"
+    },
+    {
+      "id": "80b0",
+      "name": "SAYYAD AHAMMAD HUSSAIN JANI",
+      "email": "sameersayyad5206@gmail.com",
+      "password": "786"
+    },
+    {
+      "id": "cb85",
+      "name": "Prasanth",
+      "email": "prasanth@gmail.com",
+      "password": "143"
+    },
+    {
+      "id": "60c1",
+      "name": "Hussain",
+      "email": "Hussain@gmail.com",
+      "password": "hussain@123"
+    },
+    {
+      "id": "fdbe",
+      "name": "Sameer",
+      "email": "Sameer@gmail.com",
+      "password": "12345"
+    },
+    {
+      "id": "f678",
+      "name": "SAYYAD AHAMMAD HUSSAIN JANI",
+      "email": "sam@gmail.com",
+      "password": "1234"
+    }
+  ],
+  "purchased": [
+    {
+      "id": "c250",
+      "name": "Condensed Milk",
+      "price": 1.9,
+      "weight": "1L"
+    },
+    {
+      "id": "71dd",
+      "name": "Yogurt",
+      "price": 2.8,
+      "weight": "250g",
+      "image": "/images/yogurt.png"
+    },
+    {
+      "id": "0eba",
+      "name": "Condensed Milk",
+      "price": 1.9,
+      "weight": "1L",
+      "image": "/images/condensed-milk.png"
+    },
+    {
+      "id": "eb1a",
+      "name": "Beef",
+      "price": 6,
+      "weight": "1kg",
+      "image": "/images/beef.png"
+    },
+    {
+      "id": "102b",
+      "name": "Salmon",
+      "price": 6,
+      "weight": "1kg",
+      "image": "/images/salmon.png"
+    },
+    {
+      "id": "5a08",
+      "name": "Condensed Milk",
+      "price": 1.9,
+      "weight": "1L",
+      "image": "/images/condensed-milk.png"
+    },
+    {
+      "id": "2bc4",
+      "name": "Yogurt",
+      "price": 2.8,
+      "weight": "250g",
+      "image": "/images/yogurt.png"
+    },
+    {
+      "id": "65ee",
+      "name": "Condensed Milk",
+      "price": 1.9,
+      "weight": "1L",
+      "image": "/images/condensed-milk.png"
+    },
+    {
+      "id": "230c",
+      "name": "Beef",
+      "price": 6,
+      "weight": "1kg",
+      "image": "/images/beef.png"
+    },
+    {
+      "id": "1449",
+      "name": "Salmon",
+      "price": 6,
+      "weight": "1kg",
+      "image": "/images/salmon.png"
+    },
+    {
+      "id": "2b7a",
+      "name": "Condensed Milk",
+      "price": 1.9,
+      "weight": "1L",
+      "image": "/images/condensed-milk.png"
+    },
+    {
+      "id": "99ac",
+      "name": "Yogurt",
+      "price": 2.8,
+      "weight": "250g",
+      "image": "/images/yogurt.png"
+    },
+    {
+      "id": "e4c5",
+      "name": "Condensed Milk",
+      "price": 1.9,
+      "weight": "1L",
+      "image": "/images/condensed-milk.png"
+    },
+    {
+      "id": "4965",
+      "name": "Beef",
+      "price": 6,
+      "weight": "1kg",
+      "image": "/images/beef.png"
+    },
+    {
+      "id": "dcb0",
+      "name": "Salmon",
+      "price": 6,
+      "weight": "1kg",
+      "image": "/images/salmon.png"
+    },
+    {
+      "id": "3cbf",
+      "name": "Condensed Milk",
+      "price": 1.9,
+      "weight": "1L",
+      "image": "/images/condensed-milk.png"
+    },
+    {
+      "id": "7bdb",
+      "name": "Yogurt",
+      "price": 2.8,
+      "weight": "250g",
+      "image": "/images/yogurt.png"
+    },
+    {
+      "id": "0092",
+      "name": "Condensed Milk",
+      "price": 1.9,
+      "weight": "1L",
+      "image": "/images/condensed-milk.png"
+    },
+    {
+      "id": "bd7e",
+      "name": "Beef",
+      "price": 6,
+      "weight": "1kg",
+      "image": "/images/beef.png"
+    },
+    {
+      "id": "aea9",
+      "name": "Salmon",
+      "price": 6,
+      "weight": "1kg",
+      "image": "/images/salmon.png"
+    },
+    {
+      "id": "35a1",
+      "name": "Condensed Milk",
+      "price": 1.9,
+      "weight": "1L",
+      "image": "/images/condensed-milk.png"
+    },
+    {
+      "id": "829e",
+      "name": "Condensed Milk",
+      "price": 1.9,
+      "weight": "1L",
+      "image": "/images/condensed-milk.png"
+    },
+    {
+      "id": "e71f",
+      "name": "Slice Cheese",
+      "price": 3,
+      "weight": "500g",
+      "image": "/images/slice-cheese.png"
+    },
+    {
+      "id": "9484",
+      "name": "Milk",
+      "price": 2.8,
+      "weight": "1L",
+      "image": "/images/milk.png"
+    },
+    {
+      "id": "3f23",
+      "name": "Cheese",
+      "price": 2,
+      "weight": "500g",
+      "image": "/images/cheese.png"
+    },
+    {
+      "id": "e266",
+      "name": "Condensed Milk",
+      "price": 1.9,
+      "weight": "1L",
+      "image": "/images/condensed-milk.png"
+    },
+    {
+      "id": "f035",
+      "name": "Milk",
+      "price": 2.8,
+      "weight": "1L",
+      "image": "/images/milk.png"
+    },
+    {
+      "id": "caad",
+      "name": "Tofu",
+      "price": 6.3,
+      "weight": "500g",
+      "image": "/images/tofu.png"
+    },
+    {
+      "id": "4729",
+      "name": "Tilapia",
+      "price": 5.5,
+      "weight": "1kg",
+      "image": "/images/tilapia.png"
+    },
+    {
+      "id": "a486",
+      "name": "Salmon",
+      "price": 6,
+      "weight": "1kg",
+      "image": "/images/salmon.png"
+    },
+    {
+      "id": "21b3",
+      "name": "Ricotta Cheese",
+      "price": 5.8,
+      "weight": "500g",
+      "image": "/images/ricotta-cheese.png"
+    },
+    {
+      "id": "5ab3",
+      "name": "Slice Cheese",
+      "price": 3,
+      "weight": "500g",
+      "image": "/images/slice-cheese.png"
+    },
+    {
+      "id": "ba66",
+      "name": "Slice Cheese",
+      "price": 3,
+      "weight": "500g",
+      "image": "/images/slice-cheese.png"
+    },
+    {
+      "id": "7cb3",
+      "name": "Cheese",
+      "price": 2,
+      "weight": "500g",
+      "image": "/images/cheese.png"
+    },
+    {
+      "id": "0238",
+      "name": "Eggs",
+      "price": 1.8,
+      "weight": "1 dozen",
+      "image": "/images/eggs.png"
+    },
+    {
+      "id": "d473",
+      "name": "Lettuce",
+      "price": 4,
+      "weight": "1kg",
+      "image": "/images/lettuce.png"
+    },
+    {
+      "id": "184f",
+      "name": "Kiwi",
+      "price": 2.05,
+      "weight": "250g",
+      "image": "/images/kiwi.png"
+    },
+    {
+      "id": "d664",
+      "name": "Yogurt",
+      "price": 2.8,
+      "weight": "250g",
+      "image": "/images/yogurt.png"
+    },
+    {
+      "id": "8dd7",
+      "name": "Cheese",
+      "price": 2,
+      "weight": "500g",
+      "image": "/images/cheese.png"
+    },
+    {
+      "id": "a213",
+      "name": "Condensed Milk",
+      "price": 1.9,
+      "weight": "1L",
+      "image": "/images/condensed-milk.png"
+    },
+    {
+      "id": "94c5",
+      "name": "Beef",
+      "price": 6,
+      "weight": "1kg",
+      "image": "/images/beef.png"
+    },
+    {
+      "id": "39f4",
+      "name": "Beef",
+      "price": 6,
+      "weight": "1kg",
+      "image": "/images/beef.png"
+    },
+    {
+      "id": "efac",
+      "name": "Cheese",
+      "price": 2,
+      "weight": "500g",
+      "image": "/images/cheese.png"
+    },
+    {
+      "id": "3b8c",
+      "name": "Slice Cheese",
+      "price": 3,
+      "weight": "500g",
+      "image": "/images/slice-cheese.png"
+    },
+    {
+      "id": "8226",
+      "name": "Shrimp",
+      "price": 9,
+      "weight": "1kg",
+      "image": "/images/shrimp.png"
+    },
+    {
+      "id": "652f",
+      "name": "Chicken",
+      "price": 10,
+      "weight": "1kg",
+      "image": "/images/chicken-breast.png"
+    },
+    {
+      "id": "3bf2",
+      "name": "Condensed Milk",
+      "price": 1.9,
+      "weight": "1L",
+      "image": "/images/condensed-milk.png"
+    },
+    {
+      "id": "4826",
+      "name": "Condensed Milk",
+      "price": 1.9,
+      "weight": "1L",
+      "image": "/images/condensed-milk.png"
+    },
+    {
+      "id": "a122",
+      "name": "Condensed Milk",
+      "price": 1.9,
+      "weight": "1L",
+      "image": "/images/condensed-milk.png"
+    },
+    {
+      "id": "d9da",
+      "name": "Eggs",
+      "price": 1.8,
+      "weight": "1 dozen",
+      "image": "/images/eggs.png"
+    }
+  ]
+}
