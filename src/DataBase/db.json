@@ -47,6 +47,30 @@
       "name": "SAYYAD AHAMMAD HUSSAIN JANI",
       "email": "sam@gmail.com",
       "password": "1234"
+    },
+    {
+      "id": "326d",
+      "name": "hello",
+      "email": "hello@gmail.com",
+      "password": "hello"
+    },
+    {
+      "id": "725d",
+      "name": "SAYYAD AHAMMAD HUSSAIN JANI",
+      "email": "sameersay@gmail.com",
+      "password": "1234"
+    },
+    {
+      "id": "88f5",
+      "name": "hussain",
+      "email": "hussain@gmail.com",
+      "password": "1234"
+    },
+    {
+      "name": "Sameer",
+      "email": "Hi@gmail.com",
+      "password": "12345",
+      "id": "kxOTzHYYqsQ"
     }
   ],
   "purchased": [
@@ -245,159 +269,21 @@
       "weight": "500g",
       "image": "/images/tofu.png"
     },
+    
     {
-      "id": "4729",
-      "name": "Tilapia",
-      "price": 5.5,
-      "weight": "1kg",
-      "image": "/images/tilapia.png"
-    },
-    {
-      "id": "a486",
-      "name": "Salmon",
-      "price": 6,
-      "weight": "1kg",
-      "image": "/images/salmon.png"
-    },
-    {
-      "id": "21b3",
-      "name": "Ricotta Cheese",
-      "price": 5.8,
-      "weight": "500g",
-      "image": "/images/ricotta-cheese.png"
-    },
-    {
-      "id": "5ab3",
-      "name": "Slice Cheese",
-      "price": 3,
-      "weight": "500g",
-      "image": "/images/slice-cheese.png"
-    },
-    {
-      "id": "ba66",
-      "name": "Slice Cheese",
-      "price": 3,
-      "weight": "500g",
-      "image": "/images/slice-cheese.png"
-    },
-    {
-      "id": "7cb3",
-      "name": "Cheese",
-      "price": 2,
-      "weight": "500g",
-      "image": "/images/cheese.png"
-    },
-    {
-      "id": "0238",
-      "name": "Eggs",
-      "price": 1.8,
-      "weight": "1 dozen",
-      "image": "/images/eggs.png"
-    },
-    {
-      "id": "d473",
-      "name": "Lettuce",
-      "price": 4,
-      "weight": "1kg",
-      "image": "/images/lettuce.png"
-    },
-    {
-      "id": "184f",
-      "name": "Kiwi",
-      "price": 2.05,
-      "weight": "250g",
-      "image": "/images/kiwi.png"
-    },
-    {
-      "id": "d664",
-      "name": "Yogurt",
-      "price": 2.8,
-      "weight": "250g",
-      "image": "/images/yogurt.png"
-    },
-    {
-      "id": "8dd7",
-      "name": "Cheese",
-      "price": 2,
-      "weight": "500g",
-      "image": "/images/cheese.png"
-    },
-    {
-      "id": "a213",
       "name": "Condensed Milk",
       "price": 1.9,
       "weight": "1L",
-      "image": "/images/condensed-milk.png"
+      "image": "/images/condensed-milk.png",
+      "id": "zdGubg0681c"
     },
     {
-      "id": "94c5",
-      "name": "Beef",
-      "price": 6,
-      "weight": "1kg",
-      "image": "/images/beef.png"
-    },
-    {
-      "id": "39f4",
-      "name": "Beef",
-      "price": 6,
-      "weight": "1kg",
-      "image": "/images/beef.png"
-    },
-    {
-      "id": "efac",
-      "name": "Cheese",
-      "price": 2,
-      "weight": "500g",
-      "image": "/images/cheese.png"
-    },
-    {
-      "id": "3b8c",
-      "name": "Slice Cheese",
-      "price": 3,
-      "weight": "500g",
-      "image": "/images/slice-cheese.png"
-    },
-    {
-      "id": "8226",
-      "name": "Shrimp",
-      "price": 9,
-      "weight": "1kg",
-      "image": "/images/shrimp.png"
-    },
-    {
-      "id": "652f",
-      "name": "Chicken",
-      "price": 10,
-      "weight": "1kg",
-      "image": "/images/chicken-breast.png"
-    },
-    {
-      "id": "3bf2",
       "name": "Condensed Milk",
       "price": 1.9,
       "weight": "1L",
-      "image": "/images/condensed-milk.png"
-    },
-    {
-      "id": "4826",
-      "name": "Condensed Milk",
-      "price": 1.9,
-      "weight": "1L",
-      "image": "/images/condensed-milk.png"
-    },
-    {
-      "id": "a122",
-      "name": "Condensed Milk",
-      "price": 1.9,
-      "weight": "1L",
-      "image": "/images/condensed-milk.png"
-    },
-    {
-      "id": "d9da",
-      "name": "Eggs",
-      "price": 1.8,
-      "weight": "1 dozen",
-      "image": "/images/eggs.png"
+      "image": "/images/condensed-milk.png",
+      "id": "nZX16pwvZ7s"
     }
-  ]
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
